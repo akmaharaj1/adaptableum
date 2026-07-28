@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Ak Security</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-row">
+    <div class="logo">AK<span>/</span>SECURITY</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero no-rule" style="padding-bottom:20px;">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h1 style="max-width:18ch;">Tell me what's going on.</h1>
+      <p class="lead">A short description of what you need is enough to start — audit, hardening, personal security, or a panic button setup.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <!-- FORMSPREE: replace YOUR_FORM_ID at formspree.io (free tier) so this works with no backend of your own -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required autocomplete="name">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+
+        <label for="message">What do you need?</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button type="submit" class="btn btn-primary">Send</button>
+      </form>
+      <p class="note">This form uses Formspree (free tier) so no server is needed — sign up at formspree.io, create a form, and drop your form ID into the action URL above. Submissions land in your inbox.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Ak Security</p>
+    <p>Cape Town, South Africa</p>
+  </div>
+</footer>
+
+</body>
+</html>
